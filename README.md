@@ -159,7 +159,3 @@ pip install -r requirements.txt
 Then open `NLP-Pipeline.ipynb` in Jupyter and run the cells sequentially.
 
 > **Note:** ELMo support (via AllenNLP) is optional and commented out in `requirements.txt` due to its heavy install footprint.
-
-## License
-
-This project is licensed under the terms of the [MIT License](LICENSE).
